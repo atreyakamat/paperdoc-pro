@@ -213,7 +213,7 @@ sudo apt-get install -y postgresql postgresql-contrib
 sudo -u postgres createdb paperdoc
 
 # 3. Clone and build
-git clone <repo-url> /opt/paperdoc-pro
+git clone https://github.com/atreyakamat/paperdoc-pro.git /opt/paperdoc-pro
 cd /opt/paperdoc-pro
 npm ci
 npx prisma db push
